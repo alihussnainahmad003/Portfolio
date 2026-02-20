@@ -1,0 +1,605 @@
+/* =======================
+   GLOBAL RESET & VARIABLES
+======================= */
+:root {
+    --primary: #00adb5;
+    --secondary: #ff0033;
+    --dark: #0f172a;
+    --light: #f8fafc;
+    --glass: rgba(255, 255, 255, 0.15);
+    font-family: 'Poppins', sans-serif;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', system-ui, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #93a1e2;
+    color: var(--light);
+}
+
+/* =======================
+   BACKGROUNDS
+======================= */
+.home-bg {
+    background: radial-gradient(circle at top, #0f172a, #020617);
+}
+
+.login-bg,
+.signup-bg {
+    background: linear-gradient(120deg, #0f172a, #020617);
+}
+
+/* =======================
+   NAVBAR
+======================= */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(15px);
+    background: rgba(2, 6, 23, 0.7);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--light);
+    font-size: 16px;
+    position: relative;
+}
+
+.navbar a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background: var(--primary);
+    transition: 0.3s;
+}
+
+.navbar a:hover::after {
+    width: 100%;
+}
+
+#sign {
+    background: var(--primary);
+    padding: 6px 14px;
+    border-radius: 30px;
+}
+
+#sign a {
+    color: black;
+    font-weight: 600;
+}
+
+/* =========================
+   FORM PAGES: SIGNUP / LOGIN
+============================ */
+
+body.signup-bg, body.login-bg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.form-container {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    text-align: center;
+    color: white;
+}
+
+.form-container h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+    color: aqua;
+}
+
+.form-container label {
+    display: block;
+    margin: 5px 0 5px;
+    text-align: left;
+    font-weight: 500;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 6px;
+    border-radius: 12px;
+    border: none;
+    margin-bottom: 10px;
+    font-size: 16px;
+    outline: none;
+    background-color: rgba(255,255,255,0.1);
+    color: white;
+    border-bottom: 1px solid white;
+    transition: 0.3s;
+}
+
+.form-container input:focus {
+    border-bottom: 2px solid aqua;
+    background-color: rgba(255,255,255,0.15);
+}
+
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(45deg, rgb(255,0,51), aqua);
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+    color: black;
+}
+
+.form-container button:hover {
+    background: linear-gradient(45deg, aqua, rgb(255,0,51));
+    transform: scale(1.05);
+    color: black;
+}
+
+.form-container a {
+    color: aqua;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.form-container a:hover {
+    color: rgb(255,0,51);
+}
+
+.text-center {
+    margin-top: 15px;
+    font-size: 15px;
+    color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+    .form-container {
+        padding: 30px 20px;
+    }
+
+    .form-container h2 {
+        font-size: 26px;
+    }
+
+    .form-container input {
+        padding: 10px;
+    }
+
+    .form-container button {
+        font-size: 16px;
+    }
+}
+
+/* ===============================
+   PORTFOLIO SECTION STYLING
+================================ */
+
+/* Hero Section */
+.hero {
+    padding: 160px 15% 120px;
+    background: linear-gradient(to right, #000, #111);
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #ccc;
+    max-width: 600px;
+    margin: auto;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 35px;
+    background: rgb(255,0,51);
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-btn:hover {
+    background: aqua;
+    color: black;
+}
+
+/* about-portfolio */
+.about-portfolio {
+    background: #0e0e0e;
+    padding: 80px 15%;
+    text-align: center;
+    color: white;
+}
+
+.about-portfolio h2 {
+    font-size: 38px;
+    color: aqua;
+    margin-bottom: 20px;
+}
+
+.about-portfolio p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #ccc;
+}
+
+/* projects */
+.projects {
+    padding: 120px 60px;
+    background: linear-gradient(to right, #000, #111, #000);
+}
+
+.projects h1 {
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 50px;
+    color: white;
+    letter-spacing: 2px;
+}
+
+.project {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    align-items: center;
+}
+
+.proj {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    overflow: hidden;
+    padding: 18px;
+    transition: all 0.4s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.proj:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+.proj img {
+    width: 350px;
+    height: 320px;
+    border-radius: 15px;
+    object-fit: cover;
+    border-bottom: 2px solid rgba(255, 0, 51, 0.6);
+}
+
+.proj h2 {
+    font-size: 26px;
+    margin: 15px 20px 5px;
+    color: rgb(255, 0, 51);
+}
+
+.proj p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 20px 15px;
+    color: #e5e7eb;
+}
+
+.proj button {
+    margin: 0 20px 20px;
+    padding: 8px 22px;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(45deg, rgb(255, 0, 51), aqua);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.proj button:hover {
+    background: linear-gradient(45deg, aqua, rgb(255, 0, 51));
+    transform: scale(1.1);
+    color: black;
+}
+
+
+
+/* ===============================
+   INDIVIDUAL PORTFOLIO PAGE
+================================ */
+.portfolio-hero {
+    min-height: 85vh;
+    padding-top: 140px;
+    text-align: center;
+}
+
+.portfolio-hero h1 {
+    font-size: 60px;
+    color: aqua;
+    padding-top:100px ;
+}
+
+.portfolio-hero h3 {
+    font-size: 28px;
+    margin: 10px 0;
+    color: rgb(255, 0, 51);
+}
+
+.portfolio-hero p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+/* Sections */
+.portfolio-section {
+    padding: 100px 10%;    
+}
+
+.portfolio-section.dark {
+    background: linear-gradient(to right, black, #111, black);
+}
+
+.portfolio-section h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: white;
+}
+#about{
+    background: linear-gradient(to right, black, #111, black);
+
+}
+
+/* Skills */
+.portfolio-skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.portfolio-skills span {
+    background: rgba(255,255,255,0.08);
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.portfolio-skills {
+    text-align: center;
+}
+
+.portfolio-skills i {
+    color: aqua;
+    margin-right: 8px;
+    font-size: 50px;
+}
+
+/* Work */
+.portfolio-work {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.work-card {
+    background: rgba(255,255,255,0.06);
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.work-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+}
+
+/* time */
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.timeline-box {
+    background: rgba(255,255,255,0.07);
+    padding: 25px;
+    border-left: 4px solid aqua;
+    border-radius: 10px;
+}
+
+.timeline-box span {
+    color: rgb(255, 0, 51);
+    font-size: 14px;
+}
+
+/* Tools */
+#tools{
+    background: none;
+}
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+.tools-grid div {
+    background: rgba(255,255,255,0.08);
+    padding: 15px;
+    text-align: center;
+    border-radius: 12px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.tools-grid div:hover {
+    background: aqua;
+    color: black;
+}
+
+/* Contact */
+.portfolio-contact p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.portfolio-contact i {
+    color: rgb(255, 0, 51);
+}
+
+/* Back Button */
+.back-btn {
+    margin-top: 30px;
+    padding: 10px 30px;
+    border-radius: 25px;
+    border: none;
+    background: aqua;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.back-btn:hover {
+    background: rgb(255, 0, 51);
+    color: white;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+    .portfolio-hero h1 {
+        font-size: 42px;
+    }
+
+    .portfolio-section {
+        padding: 70px 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .projects {
+        padding: 80px 25px;
+    }
+
+    .projects h1 {
+        font-size: 36px;
+    }
+
+    .proj img {
+        height: 180px;
+    }
+}
+
+/* ===============================
+   CONTACT PAGE
+================================ */
+
+.contact {
+    background: #111;
+    padding: 80px 15%;
+    text-align: center;
+    color: white;
+}
+
+.contact h2 {
+    font-size: 40px;
+    color: aqua;
+    margin-bottom: 30px;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: auto;
+}
+
+.contact input {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    background: #222;
+    border: none;
+    border-radius: 8px;
+    color: white;
+}
+
+.contact input[type="submit"] {
+    background: rgb(255,0,51);
+    cursor: pointer;
+}
+
+.contact input[type="submit"]:hover {
+    background: aqua;
+    color: black;
+}
+
+/* =======================
+   FOOTER
+======================= */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: white;
+    background-color: #000;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+footer span{
+    color:#ff0033;
+    font-size: large;
+}
+ /* RESPONSIVE */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .home h1 {
+        font-size: 2.5rem;
+    }
+
+    .form-container {
+        width: 90%;
+    }
+}

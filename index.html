@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav class="navbar">
+    <h2 class="logo"><i class="fa-solid fa-user-tie"></i> Portfolio</h2>
+    <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li id="sign"><a id="authBtn" href="signup.html">Sign In</a></li>
+        <li id="sign"><a id="authBtn" href="login.html">Sign Out</a></li>
+    </ul>
+</nav>
+
+<section class="hero" id="hero">
+    <h1>Professional Web Portfolios</h1>
+    <p>
+        Discover skilled developers and designers, their work,
+        experience, and creative journey.
+    </p>
+    <a href="#projects" class="hero-btn">Explore Portfolios</a>
+</section>
+
+<section class="about-portfolio" id="about">
+    <h2>About This Platform</h2>
+    <p>
+        This platform showcases individual professional portfolios
+        of developers and designers. Each profile highlights
+        technical expertise, creativity, and real-world project experience.
+        <br><br>
+        Click on any portfolio to explore detailed skills,
+        projects, and background.
+    </p>
+</section>
+<!-- Portfolio Section -->
+<div class="projects" id="projects">
+    <h1>Portfolios</h1>
+    <div class="project">
+        <div class="proj">
+            <img src="my photo.jpg">
+            <h2>Ali Hussnain</h2>
+            <p>Mern Stack Developer | Figma</p>
+            <a href="portfolio1.html"><button>View More</button></a>
+        </div>
+        <div class="proj">
+            <img src="Mudasir Abbas.jpeg">
+            <h2>Mudasir Abbas</h2>
+            <p>Frontend Developer| UI</p>
+            <a href="portfolio2.html"><button>View More</button></a>
+        </div>
+        <div class="proj">
+            <img src="ahmad photo 2.jpg">
+            <h2>Ahmad Anjum</h2>
+            <p>Wordpress & Frontend Developer | UX</p>
+            <a href="portfolio3.html"><button>View More</button></a>
+        </div>
+    </div>
+</div>
+<section class="contact" id="contact">
+    <h2>Contact</h2>
+    <form action="contact.php" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="message" placeholder="Your Message" required>
+        <input type="submit" value="Send Message">
+    </form>
+</section>
+<footer>
+    <b> Copyright&copy; 2025 All rights reserved.
+</footer>
+</body>
